@@ -1,0 +1,6 @@
+*.o
+expensemate
+expensemate.exe
+categories.txt
+transactions.txt
+budgets.txt
