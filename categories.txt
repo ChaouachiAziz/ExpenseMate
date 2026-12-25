@@ -1,0 +1,5 @@
+1|Food
+2|Transportation
+3|Housing
+4|Entertainment
+5|Health

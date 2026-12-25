@@ -1,0 +1,98 @@
+# depslib dependency file v1.0
+1797884096 source:c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\budgets.c
+	"budgets.h"
+	"categories.h"
+	"transactions.h"
+	"input.h"
+	"storage.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<limits.h>
+
+1797884096 c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\budgets.h
+	"expensemate.h"
+
+1797884096 c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\expensemate.h
+
+1797884096 c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\categories.h
+	"expensemate.h"
+
+1797884096 c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\transactions.h
+	"expensemate.h"
+
+1797884096 c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\input.h
+	"expensemate.h"
+	<stddef.h>
+
+1797884096 c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\storage.h
+	"expensemate.h"
+
+1797884096 source:c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\categories.c
+	"categories.h"
+	"transactions.h"
+	"budgets.h"
+	"input.h"
+	"storage.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<limits.h>
+
+1797884096 source:c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\input.c
+	"input.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<limits.h>
+
+1797884096 source:c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\main.c
+	<stdio.h>
+	"expensemate.h"
+	"input.h"
+	"categories.h"
+	"transactions.h"
+	"statistics.h"
+	"budgets.h"
+	"storage.h"
+
+1797884096 c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\statistics.h
+	"expensemate.h"
+
+1797884096 source:c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\statistics.c
+	"statistics.h"
+	"categories.h"
+	"transactions.h"
+	"input.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<limits.h>
+
+1797884096 source:c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\storage.c
+	"storage.h"
+	"input.h"
+	"categories.h"
+	"transactions.h"
+	"budgets.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<limits.h>
+
+1797884096 source:c:\users\chaouachiaziz\desktop\fac\c\v1\expensemate\transactions.c
+	"transactions.h"
+	"categories.h"
+	"input.h"
+	"storage.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<limits.h>
+
